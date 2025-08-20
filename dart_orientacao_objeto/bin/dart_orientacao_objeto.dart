@@ -31,8 +31,8 @@ void main() {
       ///Jotaro Kujoh
       JojoCharacter Jotaro = JojoCharacter(
         name: 'Jotaro Kujoh',
-        universe: 'universe',
-        mainSkill: 'mainSkill',
+        universe: 'Jojo bizarre adventure',
+        mainSkill: 'Força e velocidade',
         isProtagonist: true,
         childrenCount: 1,
         country: 'Japao',

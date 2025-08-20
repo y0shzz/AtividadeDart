@@ -25,9 +25,9 @@ class Character {
     String print(){
       return '''
       name: $name 
-      universe: $universe 
-      mainSkill: $mainSkill 
-      isProtagonist: $isProtagonist 
+      universe: $universe\n 
+      mainSkill: $mainSkill\n 
+      isProtagonist: $isProtagonist\n 
       childrenCount: $childrenCount\n''';
     }
 }

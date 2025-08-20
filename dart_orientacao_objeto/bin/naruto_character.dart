@@ -25,9 +25,9 @@ class NarutoCharacter extends Character{
     @override
       String print(){
       String printResult = '''${super.print()}
-      country: $country 
-      village: $village 
-      patente: $patente''';
+      country: $country\n 
+      village: $village\n 
+      patente: $patente\n''';
       return printResult;
     }
 }

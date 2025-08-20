@@ -23,8 +23,8 @@ class JojoCharacter extends NarutoCharacter{
   @override
   String print(){
       String printResult = '''${super.print()}
-      StandName: $standName
-      Standmovel: $standmovel''';
+      StandName: $standName\n
+      Standmovel: $standmovel\n''';
       return printResult;
     }
 }
